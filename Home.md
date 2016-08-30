@@ -1,5 +1,5 @@
 Work-around:
 
-import
+https://github.com/webpack/json-loader
 
-json-loader
+source: https://github.com/webpack/webpack/issues/2064
